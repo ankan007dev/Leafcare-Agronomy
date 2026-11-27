@@ -7,6 +7,27 @@ venv/
 env/
 .pytest_cache/
 
+# Environment variables, API keys, tokens, & local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*.json
+secrets.yaml
+secrets.yml
+
+# Local IDE & database files
+.vscode/
+.idea/
+*.db
+*.sqlite
+*.sqlite3
+
 # Raw downloaded datasets (~3 GB) — fetch via scripts/download_datasets.py
 data/
 
