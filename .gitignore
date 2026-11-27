@@ -1,0 +1,18 @@
+# Python bytecodes & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Raw downloaded datasets (~3 GB) — fetch via scripts/download_datasets.py
+data/
+
+# Temporary diagnostic output images & OS files
+artifacts/*.png
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

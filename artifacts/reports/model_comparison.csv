@@ -1,0 +1,8 @@
+Model,CV_Accuracy_Mean,CV_Accuracy_Std,CV_F1_Mean,Test_Accuracy,Test_Precision,Test_Recall,Test_Macro_F1,Test_ROC_AUC,Cohens_Kappa,Train_Time_s,Clf_Latency_ms
+SoftVoting_Ensemble,48.68,1.6,53.11,52.88,59.54,55.84,56.57,94.16,0.5152,12.51,1.543
+HistGradientBoosting,49.24,1.12,51.91,51.82,55.81,53.46,53.98,93.44,0.5042,17.498,0.159
+MLP_NeuralNet,49.06,1.06,52.92,51.37,56.28,53.68,53.87,94.01,0.4997,5.1,0.018
+LogisticRegression,44.34,1.09,49.48,48.98,55.95,52.33,53.29,92.96,0.4752,2.103,0.012
+RandomForest,49.15,0.9,51.82,50.84,54.44,52.83,52.51,93.01,0.4943,1.59,0.08
+ExtraTrees,49.01,1.01,51.81,50.22,53.75,52.83,52.17,92.43,0.488,0.571,0.109
+RBF_SVM,43.23,0.56,41.89,46.15,49.73,50.92,45.72,92.38,0.4469,6.672,1.257
